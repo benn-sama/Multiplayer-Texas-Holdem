@@ -11,3 +11,6 @@ We have created an Online Texas Hold'em app, a platform for people to play poker
 
 - [User Guide](docs/USER_GUIDE.md) — How to create an account, play a game, use the tutorial, manage friends, and more.
 - [Technical Guide](docs/TECHNICAL_GUIDE.md) — Setup, configuration, running the backend and frontend, and running tests.
+
+This project was previously in a private organization. Making this public  
+Other developer: @chrisJ1252
