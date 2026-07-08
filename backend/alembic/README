@@ -1,0 +1,40 @@
+# Instructions  
+  
+## Prerequisites  
+  
+- You MUST have a .env file within the server directory. If not, the program won't know what you're talking about.  
+- You MUST have postgres downloaded if not, then none of this will work. Click this link for instructions [Instructions](../POSTGRES_SET_UP.md)
+- You MUST have posgres running.  
+- You MUST have a postgresql database. Alembic automatically creates tables, but can't create actual databases.
+- You MUST have and know your postgresql password, which user, which port the db is in, and db name.  
+- You MUST be within your python3.12 environment. Alembic is dependent on sqlalchemy
+
+## Creating a new migration file  
+NOTE: You probably don't need to mess with this either way unless db NEEDS to be changed. Continue to "updateing DB"
+TIP: This is basically pushing a branch into the main file in github.  
+  
+### This will generate the version file.
+```  
+alembic revision --autogenerate -m "describe change within the string here"  
+```  
+  
+### Apply the schema locally
+  
+```
+alembic uprade head
+```
+  
+After all of that, you should be able to push it normally to github.  
+  
+## Updating your DB  
+REMINDER: you must have a DATABASE_URL within your .env file.  
+  
+### Apply migration
+TIP: This is basically using git pull but for databases  
+  
+```  
+alembic upgrade head  
+```  
+  
+Thats it for updating your DB!  
+Pretty easy huh?
